@@ -1,0 +1,55 @@
+{
+  "name": "TailDeck 官方源",
+  "identifier": "com.taildeck.repo",
+  "subtitle": "iPhone 原生 Liquid Glass Tailscale API v2 控制台",
+  "description": "TailDeck 是面向 iOS 26+ 的纯控制面 Tailscale API v2 管理应用，覆盖设备、子网路由与 Exit Node、Services、Apps、DNS、ACL、Auth Keys、成员、Posture、Webhooks 与日志流。",
+  "iconURL": "https://raw.githubusercontent.com/Francis-G-Liu/TailDeck/main/icon.png",
+  "website": "https://github.com/Francis-G-Liu/TailDeck",
+  "tintColor": "#3B6EF5",
+  "apps": [
+    {
+      "name": "TailDeck",
+      "bundleIdentifier": "com.taildeck.console",
+      "developerName": "Francis Liu",
+      "subtitle": "Tailscale API v2 液态玻璃控制台",
+      "localizedDescription": "iPhone 原生 SwiftUI（iOS 26+ Liquid Glass 液态玻璃）打造的 Tailscale API v2 纯控制面控制台。\n\n核心功能：\n• 设备管理：搜索、筛选、审批、重命名、改 IPv4、标签、密钥过期、删除\n• Ping 延迟测速：TCP 握手 RTT 探测 + 云端 DERP 节点延迟快照\n• 子网路由 & Exit Node 审批、Services (TailVIP)、Apps (App Connectors)\n• DNS 完整配置与 ACL HuJSON 编辑器（校验、预览、ETag 防冲突保存）\n• Auth Keys、OAuth Clients / 联邦身份、成员管理、邀请、全局设置与联系人\n• Posture 第三方集成、Webhooks、审计/流量日志、Log Streaming 与 API-only Tailnets\n• Keychain 凭据存储、可选 Face ID 锁定、多 Tailnet Profile 与演示模式\n\n注：本应用为纯控制面控制台，不承担本机 VPN / 内网连接流量。",
+      "iconURL": "https://raw.githubusercontent.com/Francis-G-Liu/TailDeck/main/icon.png",
+      "tintColor": "#3B6EF5",
+      "category": "utilities",
+      "version": "1.0.0",
+      "versionDate": "2026-12-30T03:02:32Z",
+      "versionDescription": "首个正式版本 v1.0.0：\n• iOS 26+ 原生 Liquid Glass 液态玻璃界面与启动欢迎页\n• 完整覆盖 Tailscale API v2 14 大资源域（83 种方法与路径组合）\n• 支持设备详情 TCP Ping 延迟测速与 DERP 节点快照\n• 支持 OAuth 2.0 自动续签、API Key、Keychain 与 Face ID 锁\n• 内置完整交互式演示模式",
+      "downloadURL": "https://github.com/Francis-G-Liu/TailDeck/releases/download/v1.0.0/TailDeck.ipa",
+      "size": 3082758,
+      "minOSVersion": "26.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-30T03:02:32Z",
+          "localizedDescription": "首个正式版本 v1.0.0：\n• iOS 26+ 原生 Liquid Glass 液态玻璃界面与启动欢迎页\n• 完整覆盖 Tailscale API v2 14 大资源域（83 种方法与路径组合）\n• 支持设备详情 TCP Ping 延迟测速与 DERP 节点快照\n• 支持 OAuth 2.0 自动续签、API Key、Keychain 与 Face ID 锁\n• 内置完整交互式演示模式",
+          "downloadURL": "https://github.com/Francis-G-Liu/TailDeck/releases/download/v1.0.0/TailDeck.ipa",
+          "size": 3082758,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "使用 Face ID 保护您的 Tailscale 控制台与 API 凭据。"
+        }
+      }
+    }
+  ],
+  "news": [
+    {
+      "title": "TailDeck v1.0.0 首发",
+      "identifier": "taildeck-v1-0-0",
+      "caption": "iOS 26+ 原生 Liquid Glass 液态玻璃 Tailscale API v2 控制台现已上线，支持 Zeus / AltStore / SideStore / Feather 订阅安装。",
+      "date": "2026-12-30T03:02:32Z",
+      "tintColor": "#3B6EF5",
+      "url": "https://github.com/Francis-G-Liu/TailDeck/releases/tag/v1.0.0",
+      "notify": true
+    }
+  ]
+}

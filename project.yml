@@ -1,0 +1,83 @@
+name: TailDeck
+options:
+  bundleIdPrefix: com.taildeck
+  deploymentTarget:
+    iOS: "26.0"
+  xcodeVersion: "26.0"
+  generateEmptyDirectories: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    TARGETED_DEVICE_FAMILY: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    INFOPLIST_FILE: TailDeck/Resources/Info.plist
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+
+targets:
+  TailDeck:
+    type: application
+    platform: iOS
+    sources:
+      - path: TailDeck
+        excludes:
+          - "Resources/Info.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.taildeck.console
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_NAME: TailDeck
+        SWIFT_EMIT_LOC_STRINGS: YES
+        IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+        SUPPORTED_PLATFORMS: "iphoneos iphonesimulator"
+        SUPPORTS_MACCATALYST: NO
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: YES
+    info:
+      path: TailDeck/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: TailDeck
+        CFBundleName: TailDeck
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        LSRequiresIPhoneOS: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+        UILaunchScreen:
+          UIColorName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSFaceIDUsageDescription: "使用 Face ID 保护您的 Tailscale 控制台与 API 凭据。"
+        CFBundleLocalizations:
+          - zh-Hans
+          - en
+
+  TailDeckTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - TailDeckTests
+      - TailDeck/Models
+      - TailDeck/Services
+      - TailDeck/App/AppState.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.taildeck.console.tests
+        INFOPLIST_FILE: ""
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  TailDeck:
+    build:
+      targets:
+        TailDeck: all
+        TailDeckTests: [test]
+    test:
+      targets:
+        - TailDeckTests

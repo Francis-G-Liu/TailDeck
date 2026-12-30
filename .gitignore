@@ -1,0 +1,26 @@
+# Xcode & Build Artifacts
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcuserstate
+xcuserdata/
+*.moved-aside
+*.hmap
+*.xccheckout
+*.xcworkspace/xcshareddata/swiftpm/configuration
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Secrets / Local Overrides
+*.p12
+*.mobileprovision
+*.pem
+*.key
+.env

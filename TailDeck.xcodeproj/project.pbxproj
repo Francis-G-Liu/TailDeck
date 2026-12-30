@@ -1,0 +1,665 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00397833DA760FA4FD27D6EA /* ACLEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9538C2F38DA687955A02F200 /* ACLEditorView.swift */; };
+		039BFEC0E60C0897119F0AF6 /* KeysHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3843AF90382A3CAC8223D83 /* KeysHubView.swift */; };
+		057E1DB0EE424FCBA83CEB3D /* DeviceDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 087C6B89B03D1A74CB7F5D5F /* DeviceDetailView.swift */; };
+		05D1AAEBA9C6B24047BB7733 /* LiquidGlassComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B61D30B405A649DF16E195F /* LiquidGlassComponents.swift */; };
+		0B756E9472191FEA8ED71C8C /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D13375A9DBB3C42A8AA61AE /* AppState.swift */; };
+		11E92D6A625D8F254BA5DBDF /* DevicesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA1176EF9E523D25C985F374 /* DevicesListView.swift */; };
+		132ABC39D6829C9DD63693F9 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8098C4EF6CC3BEF73C4EE95C /* OnboardingView.swift */; };
+		17867296272E2EC82B25C7F3 /* ProfilesSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C68E59B21CDB59B0EF964B5D /* ProfilesSettingsView.swift */; };
+		206B614A714D9A794DE3BFB5 /* MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A7140EF1F149E17CE882BE /* MockData.swift */; };
+		24626706DE37BD89DD87F01C /* WebhooksAndAWSView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6233A04DAC983B7EBF17EEF /* WebhooksAndAWSView.swift */; };
+		25C9C5F2F86380C00F3BD1A8 /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3718B2B380007C073064B8D /* OverviewView.swift */; };
+		2732B682EF8FA29B0C0E4365 /* DNSConfigView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3A68EE4EAD61EC9141F792B /* DNSConfigView.swift */; };
+		2917334ED61FEED8229F82F0 /* TailscaleAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6959ECEAEAE4F4510A6DF34E /* TailscaleAPIClient.swift */; };
+		3A3764C2073DFB713C32ECB4 /* UsersListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 626C675DC3E9688B9BA91B6E /* UsersListView.swift */; };
+		3BB67AA34B303514008AC66F /* ProfileModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE4D9A63CF4638435C7959C4 /* ProfileModels.swift */; };
+		3D6B8226BE7017D3D8FF0ACF /* AdminHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC8D7FF08CC939068A0CC70E /* AdminHubView.swift */; };
+		3DFA21E74F81C92960D8DC3E /* ProfileModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE4D9A63CF4638435C7959C4 /* ProfileModels.swift */; };
+		43AD7D7DE815D63EA1B63278 /* TailscaleAPIProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B85F3C8B399B674198E6F6F0 /* TailscaleAPIProtocol.swift */; };
+		43DA25918B780EC43DE0AB2E /* PostureIntegrationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDFE05A28AA78E802197466A /* PostureIntegrationsView.swift */; };
+		4F133D72138109D67BFBA78C /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45628A0F296B5E753E75356C /* KeychainService.swift */; };
+		5010B6F517968CBA5970F3ED /* AllRoutesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EA4E06D68293B3DCCFB3D1B /* AllRoutesView.swift */; };
+		54F147BB9C486B861316A781 /* ProfileEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9E36B7F1FD180927123A6B9 /* ProfileEditorSheet.swift */; };
+		57C3BA93BF4259EC3CE7D414 /* MockTailscaleClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCC2B7955C9E92A4AE61B0E9 /* MockTailscaleClient.swift */; };
+		70AB406229B0627BD119D2A0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B3B0977D6F9BBB38D5190242 /* Assets.xcassets */; };
+		7281BDBD4DE29ED53D1E7D10 /* PingProbeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87CAD58784A40202BE238000 /* PingProbeService.swift */; };
+		84653C7903ACC650CDE1895D /* AppsConnectorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A1FCEE90910AD98786056C /* AppsConnectorsView.swift */; };
+		88A240BB2FE90325FC3C1A9B /* BiometricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13287B8E76A3A1CB006158BF /* BiometricService.swift */; };
+		974CD2931163BB8BFD5F6C9C /* TailscaleModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB7397B10296D37DE4DCE20B /* TailscaleModels.swift */; };
+		986B499D732BAE5F9A4FF2C3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7888BEE43F472B0AA53B9945 /* ContentView.swift */; };
+		9A6DE26C9EA08450900A7078 /* TailscaleExtendedModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734BB6FE461C60AF498646D2 /* TailscaleExtendedModels.swift */; };
+		9DA02ACC49FFB5B5A66FAB60 /* TailscaleModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB7397B10296D37DE4DCE20B /* TailscaleModels.swift */; };
+		9E9B3A660D986D8A4F52C530 /* TailDeckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB72A5DBD00C6BBB0DEF2459 /* TailDeckApp.swift */; };
+		A0FB6F0CCD9CD33E3FD0E349 /* BiometricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13287B8E76A3A1CB006158BF /* BiometricService.swift */; };
+		B1160DAA5AF401BE188FDA79 /* DevicePingCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1023C3F2EA2CBE16912A026D /* DevicePingCard.swift */; };
+		BCDB5235C08841E67625006D /* ServicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C370682F31170FECBD4D8B54 /* ServicesView.swift */; };
+		BDE4C6CE25BDACB1DF59B0BC /* MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A7140EF1F149E17CE882BE /* MockData.swift */; };
+		C165D76D4DE8365881BC122F /* MockTailscaleClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCC2B7955C9E92A4AE61B0E9 /* MockTailscaleClient.swift */; };
+		C33B30D319950134FDE8FD36 /* TailscaleAPIProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B85F3C8B399B674198E6F6F0 /* TailscaleAPIProtocol.swift */; };
+		C41191F130D70050D5B62DBB /* LogsAndStreamView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6B45E5F0D0F2BE38B48528E /* LogsAndStreamView.swift */; };
+		C5D2EDC4BD4E4A49B59B845B /* TailscaleExtendedModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 734BB6FE461C60AF498646D2 /* TailscaleExtendedModels.swift */; };
+		C9CC1A159FC94C475C862F9A /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45628A0F296B5E753E75356C /* KeychainService.swift */; };
+		CEE8199AFAD0915C8D8F6649 /* NetworkHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F04B8F4533EABBBAC5050BC8 /* NetworkHubView.swift */; };
+		D37AB54C14785A335A33D820 /* TailscaleAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6959ECEAEAE4F4510A6DF34E /* TailscaleAPIClient.swift */; };
+		DBE04C21B214FE52F9CE9562 /* TailnetSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AA6C44F30D9F78619D86FFF /* TailnetSettingsView.swift */; };
+		DD9586E6790F7896E7B76FD5 /* PingProbeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87CAD58784A40202BE238000 /* PingProbeService.swift */; };
+		E632337316007D33BE5EBB51 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D13375A9DBB3C42A8AA61AE /* AppState.swift */; };
+		E696471085BCEB7FF5BC42F0 /* ManagedTailnetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8766733566BB92ABB05AAB5 /* ManagedTailnetsView.swift */; };
+		EFE49EB00BF81016DBAC7CA1 /* WelcomeSplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08D2BD54EC4E10DDAB7F21F9 /* WelcomeSplashView.swift */; };
+		F9853A5E96B3E0F1736E67AB /* ControlPlaneTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E71780DA52D913D12CD8A460 /* ControlPlaneTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		087C6B89B03D1A74CB7F5D5F /* DeviceDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceDetailView.swift; sourceTree = "<group>"; };
+		08D2BD54EC4E10DDAB7F21F9 /* WelcomeSplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeSplashView.swift; sourceTree = "<group>"; };
+		0AA6C44F30D9F78619D86FFF /* TailnetSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TailnetSettingsView.swift; sourceTree = "<group>"; };
+		1023C3F2EA2CBE16912A026D /* DevicePingCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicePingCard.swift; sourceTree = "<group>"; };
+		13287B8E76A3A1CB006158BF /* BiometricService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricService.swift; sourceTree = "<group>"; };
+		2B61D30B405A649DF16E195F /* LiquidGlassComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidGlassComponents.swift; sourceTree = "<group>"; };
+		45628A0F296B5E753E75356C /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		626C675DC3E9688B9BA91B6E /* UsersListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsersListView.swift; sourceTree = "<group>"; };
+		6959ECEAEAE4F4510A6DF34E /* TailscaleAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TailscaleAPIClient.swift; sourceTree = "<group>"; };
+		734BB6FE461C60AF498646D2 /* TailscaleExtendedModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TailscaleExtendedModels.swift; sourceTree = "<group>"; };
+		7888BEE43F472B0AA53B9945 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8098C4EF6CC3BEF73C4EE95C /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		87CAD58784A40202BE238000 /* PingProbeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PingProbeService.swift; sourceTree = "<group>"; };
+		8D13375A9DBB3C42A8AA61AE /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		8EA4E06D68293B3DCCFB3D1B /* AllRoutesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AllRoutesView.swift; sourceTree = "<group>"; };
+		9538C2F38DA687955A02F200 /* ACLEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ACLEditorView.swift; sourceTree = "<group>"; };
+		A6233A04DAC983B7EBF17EEF /* WebhooksAndAWSView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebhooksAndAWSView.swift; sourceTree = "<group>"; };
+		A8766733566BB92ABB05AAB5 /* ManagedTailnetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManagedTailnetsView.swift; sourceTree = "<group>"; };
+		A9E36B7F1FD180927123A6B9 /* ProfileEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileEditorSheet.swift; sourceTree = "<group>"; };
+		AB72A5DBD00C6BBB0DEF2459 /* TailDeckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TailDeckApp.swift; sourceTree = "<group>"; };
+		AC8D7FF08CC939068A0CC70E /* AdminHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminHubView.swift; sourceTree = "<group>"; };
+		B3B0977D6F9BBB38D5190242 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B85F3C8B399B674198E6F6F0 /* TailscaleAPIProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TailscaleAPIProtocol.swift; sourceTree = "<group>"; };
+		BA1176EF9E523D25C985F374 /* DevicesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevicesListView.swift; sourceTree = "<group>"; };
+		BE4D9A63CF4638435C7959C4 /* ProfileModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileModels.swift; sourceTree = "<group>"; };
+		C370682F31170FECBD4D8B54 /* ServicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServicesView.swift; sourceTree = "<group>"; };
+		C68E59B21CDB59B0EF964B5D /* ProfilesSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilesSettingsView.swift; sourceTree = "<group>"; };
+		D3718B2B380007C073064B8D /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
+		D3843AF90382A3CAC8223D83 /* KeysHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeysHubView.swift; sourceTree = "<group>"; };
+		D3A68EE4EAD61EC9141F792B /* DNSConfigView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DNSConfigView.swift; sourceTree = "<group>"; };
+		D6B45E5F0D0F2BE38B48528E /* LogsAndStreamView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogsAndStreamView.swift; sourceTree = "<group>"; };
+		DCC2B7955C9E92A4AE61B0E9 /* MockTailscaleClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockTailscaleClient.swift; sourceTree = "<group>"; };
+		DDFE05A28AA78E802197466A /* PostureIntegrationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureIntegrationsView.swift; sourceTree = "<group>"; };
+		E71780DA52D913D12CD8A460 /* ControlPlaneTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlPlaneTests.swift; sourceTree = "<group>"; };
+		EB7397B10296D37DE4DCE20B /* TailscaleModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TailscaleModels.swift; sourceTree = "<group>"; };
+		EFB69E69F95F5DB4BF8ABFA6 /* TailDeck.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TailDeck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F04B8F4533EABBBAC5050BC8 /* NetworkHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkHubView.swift; sourceTree = "<group>"; };
+		F2A1FCEE90910AD98786056C /* AppsConnectorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppsConnectorsView.swift; sourceTree = "<group>"; };
+		F304F07D3C6ECE95FBB6986B /* TailDeckTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TailDeckTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F5A7140EF1F149E17CE882BE /* MockData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockData.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0D7DDF27F8A85D9E1CA31F46 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				13287B8E76A3A1CB006158BF /* BiometricService.swift */,
+				45628A0F296B5E753E75356C /* KeychainService.swift */,
+				DCC2B7955C9E92A4AE61B0E9 /* MockTailscaleClient.swift */,
+				87CAD58784A40202BE238000 /* PingProbeService.swift */,
+				6959ECEAEAE4F4510A6DF34E /* TailscaleAPIClient.swift */,
+				B85F3C8B399B674198E6F6F0 /* TailscaleAPIProtocol.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		147FAC27DE5F76F790E51787 /* Overview */ = {
+			isa = PBXGroup;
+			children = (
+				D3718B2B380007C073064B8D /* OverviewView.swift */,
+			);
+			path = Overview;
+			sourceTree = "<group>";
+		};
+		1878F13A0D50F7CD0CC0BC42 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3A1554FEA3B73F711E727008 /* Admin */,
+				D1DC4F5CE3907FAEF8DE3398 /* Devices */,
+				CA88D09611A657F7CD831F1A /* Keys */,
+				F6185175855D1DF8FF54C0F2 /* Network */,
+				147FAC27DE5F76F790E51787 /* Overview */,
+				B2BC398B2A39FD2F9D4E55A1 /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1FE753AAC34C3FFC96378EA6 /* TailDeckTests */ = {
+			isa = PBXGroup;
+			children = (
+				E71780DA52D913D12CD8A460 /* ControlPlaneTests.swift */,
+			);
+			path = TailDeckTests;
+			sourceTree = "<group>";
+		};
+		3A1554FEA3B73F711E727008 /* Admin */ = {
+			isa = PBXGroup;
+			children = (
+				AC8D7FF08CC939068A0CC70E /* AdminHubView.swift */,
+				D6B45E5F0D0F2BE38B48528E /* LogsAndStreamView.swift */,
+				A8766733566BB92ABB05AAB5 /* ManagedTailnetsView.swift */,
+				DDFE05A28AA78E802197466A /* PostureIntegrationsView.swift */,
+				C68E59B21CDB59B0EF964B5D /* ProfilesSettingsView.swift */,
+				0AA6C44F30D9F78619D86FFF /* TailnetSettingsView.swift */,
+				626C675DC3E9688B9BA91B6E /* UsersListView.swift */,
+				A6233A04DAC983B7EBF17EEF /* WebhooksAndAWSView.swift */,
+			);
+			path = Admin;
+			sourceTree = "<group>";
+		};
+		98A6ABD538FABA77C2A2F6AF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B3B0977D6F9BBB38D5190242 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B1767934B5FD730A82F0FB95 = {
+			isa = PBXGroup;
+			children = (
+				C39145DB9E669B3754FA8DAF /* TailDeck */,
+				1FE753AAC34C3FFC96378EA6 /* TailDeckTests */,
+				EBDEE01D042A98F857E94993 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B2BC398B2A39FD2F9D4E55A1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				2B61D30B405A649DF16E195F /* LiquidGlassComponents.swift */,
+				8098C4EF6CC3BEF73C4EE95C /* OnboardingView.swift */,
+				A9E36B7F1FD180927123A6B9 /* ProfileEditorSheet.swift */,
+				08D2BD54EC4E10DDAB7F21F9 /* WelcomeSplashView.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		C39145DB9E669B3754FA8DAF /* TailDeck */ = {
+			isa = PBXGroup;
+			children = (
+				EE959F9FA1AC3BE93C7F8CAD /* App */,
+				D7C707D73A4EAFB21C3820BF /* Models */,
+				98A6ABD538FABA77C2A2F6AF /* Resources */,
+				0D7DDF27F8A85D9E1CA31F46 /* Services */,
+				1878F13A0D50F7CD0CC0BC42 /* Views */,
+			);
+			path = TailDeck;
+			sourceTree = "<group>";
+		};
+		CA88D09611A657F7CD831F1A /* Keys */ = {
+			isa = PBXGroup;
+			children = (
+				D3843AF90382A3CAC8223D83 /* KeysHubView.swift */,
+			);
+			path = Keys;
+			sourceTree = "<group>";
+		};
+		D1DC4F5CE3907FAEF8DE3398 /* Devices */ = {
+			isa = PBXGroup;
+			children = (
+				087C6B89B03D1A74CB7F5D5F /* DeviceDetailView.swift */,
+				1023C3F2EA2CBE16912A026D /* DevicePingCard.swift */,
+				BA1176EF9E523D25C985F374 /* DevicesListView.swift */,
+			);
+			path = Devices;
+			sourceTree = "<group>";
+		};
+		D7C707D73A4EAFB21C3820BF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F5A7140EF1F149E17CE882BE /* MockData.swift */,
+				BE4D9A63CF4638435C7959C4 /* ProfileModels.swift */,
+				734BB6FE461C60AF498646D2 /* TailscaleExtendedModels.swift */,
+				EB7397B10296D37DE4DCE20B /* TailscaleModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EBDEE01D042A98F857E94993 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EFB69E69F95F5DB4BF8ABFA6 /* TailDeck.app */,
+				F304F07D3C6ECE95FBB6986B /* TailDeckTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EE959F9FA1AC3BE93C7F8CAD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8D13375A9DBB3C42A8AA61AE /* AppState.swift */,
+				7888BEE43F472B0AA53B9945 /* ContentView.swift */,
+				AB72A5DBD00C6BBB0DEF2459 /* TailDeckApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		F6185175855D1DF8FF54C0F2 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				9538C2F38DA687955A02F200 /* ACLEditorView.swift */,
+				8EA4E06D68293B3DCCFB3D1B /* AllRoutesView.swift */,
+				F2A1FCEE90910AD98786056C /* AppsConnectorsView.swift */,
+				D3A68EE4EAD61EC9141F792B /* DNSConfigView.swift */,
+				F04B8F4533EABBBAC5050BC8 /* NetworkHubView.swift */,
+				C370682F31170FECBD4D8B54 /* ServicesView.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		749F255CCABB895261E3E29D /* TailDeckTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5CC7B101533F67A4F88E2D39 /* Build configuration list for PBXNativeTarget "TailDeckTests" */;
+			buildPhases = (
+				9B7DA97483F5244A4800015E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TailDeckTests;
+			packageProductDependencies = (
+			);
+			productName = TailDeckTests;
+			productReference = F304F07D3C6ECE95FBB6986B /* TailDeckTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		74BBC35D561A79DB568E724D /* TailDeck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D6C8C9DEFDDA4B28D20194CA /* Build configuration list for PBXNativeTarget "TailDeck" */;
+			buildPhases = (
+				863E75D3EA1753C5B481D38E /* Sources */,
+				FCBAF0EB3A2DA075FF41C018 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TailDeck;
+			packageProductDependencies = (
+			);
+			productName = TailDeck;
+			productReference = EFB69E69F95F5DB4BF8ABFA6 /* TailDeck.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		769A7C6A51BE541A8A7C19B7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					749F255CCABB895261E3E29D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					74BBC35D561A79DB568E724D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D98C534519D7212DA735A44E /* Build configuration list for PBXProject "TailDeck" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = B1767934B5FD730A82F0FB95;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EBDEE01D042A98F857E94993 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				74BBC35D561A79DB568E724D /* TailDeck */,
+				749F255CCABB895261E3E29D /* TailDeckTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FCBAF0EB3A2DA075FF41C018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				70AB406229B0627BD119D2A0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		863E75D3EA1753C5B481D38E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00397833DA760FA4FD27D6EA /* ACLEditorView.swift in Sources */,
+				3D6B8226BE7017D3D8FF0ACF /* AdminHubView.swift in Sources */,
+				5010B6F517968CBA5970F3ED /* AllRoutesView.swift in Sources */,
+				0B756E9472191FEA8ED71C8C /* AppState.swift in Sources */,
+				84653C7903ACC650CDE1895D /* AppsConnectorsView.swift in Sources */,
+				A0FB6F0CCD9CD33E3FD0E349 /* BiometricService.swift in Sources */,
+				986B499D732BAE5F9A4FF2C3 /* ContentView.swift in Sources */,
+				2732B682EF8FA29B0C0E4365 /* DNSConfigView.swift in Sources */,
+				057E1DB0EE424FCBA83CEB3D /* DeviceDetailView.swift in Sources */,
+				B1160DAA5AF401BE188FDA79 /* DevicePingCard.swift in Sources */,
+				11E92D6A625D8F254BA5DBDF /* DevicesListView.swift in Sources */,
+				4F133D72138109D67BFBA78C /* KeychainService.swift in Sources */,
+				039BFEC0E60C0897119F0AF6 /* KeysHubView.swift in Sources */,
+				05D1AAEBA9C6B24047BB7733 /* LiquidGlassComponents.swift in Sources */,
+				C41191F130D70050D5B62DBB /* LogsAndStreamView.swift in Sources */,
+				E696471085BCEB7FF5BC42F0 /* ManagedTailnetsView.swift in Sources */,
+				BDE4C6CE25BDACB1DF59B0BC /* MockData.swift in Sources */,
+				C165D76D4DE8365881BC122F /* MockTailscaleClient.swift in Sources */,
+				CEE8199AFAD0915C8D8F6649 /* NetworkHubView.swift in Sources */,
+				132ABC39D6829C9DD63693F9 /* OnboardingView.swift in Sources */,
+				25C9C5F2F86380C00F3BD1A8 /* OverviewView.swift in Sources */,
+				7281BDBD4DE29ED53D1E7D10 /* PingProbeService.swift in Sources */,
+				43DA25918B780EC43DE0AB2E /* PostureIntegrationsView.swift in Sources */,
+				54F147BB9C486B861316A781 /* ProfileEditorSheet.swift in Sources */,
+				3BB67AA34B303514008AC66F /* ProfileModels.swift in Sources */,
+				17867296272E2EC82B25C7F3 /* ProfilesSettingsView.swift in Sources */,
+				BCDB5235C08841E67625006D /* ServicesView.swift in Sources */,
+				9E9B3A660D986D8A4F52C530 /* TailDeckApp.swift in Sources */,
+				DBE04C21B214FE52F9CE9562 /* TailnetSettingsView.swift in Sources */,
+				D37AB54C14785A335A33D820 /* TailscaleAPIClient.swift in Sources */,
+				C33B30D319950134FDE8FD36 /* TailscaleAPIProtocol.swift in Sources */,
+				C5D2EDC4BD4E4A49B59B845B /* TailscaleExtendedModels.swift in Sources */,
+				9DA02ACC49FFB5B5A66FAB60 /* TailscaleModels.swift in Sources */,
+				3A3764C2073DFB713C32ECB4 /* UsersListView.swift in Sources */,
+				24626706DE37BD89DD87F01C /* WebhooksAndAWSView.swift in Sources */,
+				EFE49EB00BF81016DBAC7CA1 /* WelcomeSplashView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9B7DA97483F5244A4800015E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E632337316007D33BE5EBB51 /* AppState.swift in Sources */,
+				88A240BB2FE90325FC3C1A9B /* BiometricService.swift in Sources */,
+				F9853A5E96B3E0F1736E67AB /* ControlPlaneTests.swift in Sources */,
+				C9CC1A159FC94C475C862F9A /* KeychainService.swift in Sources */,
+				206B614A714D9A794DE3BFB5 /* MockData.swift in Sources */,
+				57C3BA93BF4259EC3CE7D414 /* MockTailscaleClient.swift in Sources */,
+				DD9586E6790F7896E7B76FD5 /* PingProbeService.swift in Sources */,
+				3DFA21E74F81C92960D8DC3E /* ProfileModels.swift in Sources */,
+				2917334ED61FEED8229F82F0 /* TailscaleAPIClient.swift in Sources */,
+				43AD7D7DE815D63EA1B63278 /* TailscaleAPIProtocol.swift in Sources */,
+				9A6DE26C9EA08450900A7078 /* TailscaleExtendedModels.swift in Sources */,
+				974CD2931163BB8BFD5F6C9C /* TailscaleModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		12BF96BD392BE3A3E9860223 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.taildeck.console.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		355EE38834244D33B6698461 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = TailDeck/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		390D4CBAC9521FEE24305752 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TailDeck/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.taildeck.console;
+				PRODUCT_NAME = TailDeck;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3D821454143981D97AE52B8A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = TailDeck/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.taildeck.console;
+				PRODUCT_NAME = TailDeck;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		51670EF71C79ED2A4CA9B5A8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.taildeck.console.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A8E2F34B90229BF745FCB0B3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = TailDeck/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.10;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5CC7B101533F67A4F88E2D39 /* Build configuration list for PBXNativeTarget "TailDeckTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51670EF71C79ED2A4CA9B5A8 /* Debug */,
+				12BF96BD392BE3A3E9860223 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D6C8C9DEFDDA4B28D20194CA /* Build configuration list for PBXNativeTarget "TailDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				390D4CBAC9521FEE24305752 /* Debug */,
+				3D821454143981D97AE52B8A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D98C534519D7212DA735A44E /* Build configuration list for PBXProject "TailDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8E2F34B90229BF745FCB0B3 /* Debug */,
+				355EE38834244D33B6698461 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 769A7C6A51BE541A8A7C19B7 /* Project object */;
+}
